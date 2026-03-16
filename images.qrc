@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/new/logo">
+        <file>logo/logo-transparent.png</file>
+        <file>logo/icon_logo.png</file>
+        <file>logo/check_mark.png</file>
+    </qresource>
+</RCC>

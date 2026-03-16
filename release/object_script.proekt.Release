@@ -1,0 +1,10 @@
+release/SQlite.o
+release/main.o
+release/mainwindow.o
+release/secondwindow.o
+release/thirdwindow.o
+release/qrc_images.o
+release/moc_SQlite.o
+release/moc_mainwindow.o
+release/moc_secondwindow.o
+release/moc_thirdwindow.o

@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SecondWindow</class>
+ <widget class="QDialog" name="SecondWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>480</width>
+    <height>640</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QWidget" name="layoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>580</y>
+     <width>221</width>
+     <height>53</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="horizontalLayout">
+    <item>
+     <widget class="QPushButton" name="returnButton">
+      <property name="enabled">
+       <bool>true</bool>
+      </property>
+      <property name="font">
+       <font>
+        <pointsize>9</pointsize>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+	color: black;
+    border-radius: 15px;
+    border: 2px solid #FFA726;
+    background: white;
+    padding: 10px;
+}
+QPushButton:hover {
+    background: #f8f8f8;
+}</string>
+      </property>
+      <property name="text">
+       <string>BACK</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="okButton">
+      <property name="font">
+       <font>
+        <pointsize>9</pointsize>
+        <bold>false</bold>
+       </font>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+	color: black;
+    border-radius: 15px;
+    border: 2px solid #FFA726;
+    background: white;
+    padding: 10px;
+}
+QPushButton:hover {
+    background: #f8f8f8;
+}</string>
+      </property>
+      <property name="text">
+       <string>OK</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>40</y>
+     <width>370</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Create account</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="login">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>100</y>
+     <width>360</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="maxLength">
+    <number>50</number>
+   </property>
+   <property name="placeholderText">
+    <string>Login or username</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="email">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>160</y>
+     <width>360</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="maxLength">
+    <number>50</number>
+   </property>
+   <property name="placeholderText">
+    <string>Email</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="pas">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>220</y>
+     <width>360</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: white;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="maxLength">
+    <number>50</number>
+   </property>
+   <property name="echoMode">
+    <enum>QLineEdit::EchoMode::PasswordEchoOnEdit</enum>
+   </property>
+   <property name="placeholderText">
+    <string>Password</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="repeat_pas">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>280</y>
+     <width>360</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLineEdit {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    background: white;
+}</string>
+   </property>
+   <property name="maxLength">
+    <number>50</number>
+   </property>
+   <property name="echoMode">
+    <enum>QLineEdit::EchoMode::PasswordEchoOnEdit</enum>
+   </property>
+   <property name="placeholderText">
+    <string>Repeat passord</string>
+   </property>
+  </widget>
+  <widget class="QDateEdit" name="dateEdit">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>400</y>
+     <width>140</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;   /* Цвет границы */
+    border-radius: 4px;       /* Круглая форма */
+}
+
+QRadioButton::indicator:checked {
+    /*background: #FFA726;      /* Цвет при выборе */
+	image: url(C:/Users/Евгений/Desktop/c++/proekt/logo/check_mark.png);
+}
+
+/* Индикатор CheckBox */
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 4px;       /* Квадрат с закруглением */
+}
+QCheckBox::indicator:checked {
+    /*background: #FFA726;*/
+    image: url(C:/Users/Евгений/Desktop/c++/proekt/logo/check_mark.png);
+}
+</string>
+   </property>
+   <property name="maximumDate">
+    <date>
+     <year>2025</year>
+     <month>5</month>
+     <day>20</day>
+    </date>
+   </property>
+   <property name="minimumDate">
+    <date>
+     <year>1920</year>
+     <month>5</month>
+     <day>20</day>
+    </date>
+   </property>
+   <property name="displayFormat">
+    <string notr="true">dd.MM.yyyy</string>
+   </property>
+   <property name="calendarPopup">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>400</y>
+     <width>150</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Your date of birth:</string>
+   </property>
+  </widget>
+  <widget class="QCheckBox" name="check_box_pol">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>460</y>
+     <width>385</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>11</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;   /* Цвет границы */
+    border-radius: 4px;       /* Круглая форма */
+}
+
+QRadioButton::indicator:checked {
+    /*background: #FFA726;      /* Цвет при выборе */
+	image: url(:/new/logo/logo/check_mark.png);
+}
+
+/* Индикатор CheckBox */
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 4px;       /* Квадрат с закруглением */
+}
+QCheckBox::indicator:checked {
+    /*background: #FFA726;*/
+    image: url(:/new/logo/logo/check_mark.png);
+}
+</string>
+   </property>
+   <property name="text">
+    <string>I agree with the privacy policy</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="check_but_man">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>340</y>
+     <width>70</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;   /* Цвет границы */
+    border-radius: 4px;       /* Круглая форма */
+}
+
+QRadioButton::indicator:checked {
+    /*background: #FFA726;      /* Цвет при выборе */
+	image: url(:/new/logo/logo/check_mark.png);
+}
+
+/* Индикатор CheckBox */
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 4px;       /* Квадрат с закруглением */
+}
+QCheckBox::indicator:checked {
+    /*background: #FFA726;*/
+    image: url(:/new/logo/logo/check_mark.png);
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Male</string>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="check_but_wom">
+   <property name="geometry">
+    <rect>
+     <x>140</x>
+     <y>340</y>
+     <width>90</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;   /* Цвет границы */
+    border-radius: 4px;       /* Круглая форма */
+}
+
+QRadioButton::indicator:checked {
+    /*background: #FFA726;      /* Цвет при выборе */
+	image: url(:/new/logo/logo/check_mark.png);
+}
+
+/* Индикатор CheckBox */
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 4px;       /* Квадрат с закруглением */
+}
+QCheckBox::indicator:checked {
+    /*background: #FFA726;*/
+    image: url(:/new/logo/logo/check_mark.png);
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Female</string>
+   </property>
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="checked">
+    <bool>false</bool>
+   </property>
+  </widget>
+  <widget class="QRadioButton" name="check_but_error">
+   <property name="geometry">
+    <rect>
+     <x>240</x>
+     <y>340</y>
+     <width>190</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>12</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;   /* Цвет границы */
+    border-radius: 4px;       /* Круглая форма */
+}
+
+QRadioButton::indicator:checked {
+    /*background: #FFA726;      /* Цвет при выборе */
+	image: url(:/new/logo/logo/check_mark.png);
+}
+
+/* Индикатор CheckBox */
+QCheckBox::indicator {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #999;
+    border-radius: 4px;       /* Квадрат с закруглением */
+}
+QCheckBox::indicator:checked {
+    /*background: #FFA726;*/
+    image: url(:/new/logo/logo/check_mark.png);
+}
+</string>
+   </property>
+   <property name="text">
+    <string>Non-binary person</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="hintLabel">
+   <property name="geometry">
+    <rect>
+     <x>70</x>
+     <y>260</y>
+     <width>341</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QLabel" name="errorLabel">
+   <property name="geometry">
+    <rect>
+     <x>60</x>
+     <y>30</y>
+     <width>360</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>8</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
